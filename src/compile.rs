@@ -60,7 +60,7 @@ pub fn compile(root: &Path, main: &Path) -> CompileResult {
             ok: false,
             log: format!(
                 "Não foi possível executar o Tectonic ({e}).\n\
-                 Instale-o (https://tectonic-typesetting.github.io) ou coloque tectonic.exe ao lado do Tinta."
+                 Instale-o (https://tectonic-typesetting.github.io) ou coloque o tectonic ao lado do LuminaTeX."
             ),
             pdf: None,
         },
